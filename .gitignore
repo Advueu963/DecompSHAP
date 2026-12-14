@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.so
+.venv
+
+# Data and outputs (not part of the repository, see README.md)
+precomputed
+graphshapiq
+results
+figures
+ground_truths*
